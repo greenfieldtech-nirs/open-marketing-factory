@@ -1,0 +1,9 @@
+{
+  "name": "open-marketing-factory",
+  "displayName": "Open Marketing Factory",
+  "version": "0.1.0",
+  "description": "An AI marketing team in one plugin: a marketing manager entry point that routes work to 14 specialist roles (strategy, copy, content, SEO, GEO, social, email, design, analytics, DevRel, brand characters, influencer outreach, research, brand review), with a work-tracker approval gate.",
+  "author": { "name": "Open Marketing Factory contributors" },
+  "license": "MIT",
+  "keywords": ["marketing", "content", "seo", "geo", "social-media", "email", "devrel", "skills"]
+}

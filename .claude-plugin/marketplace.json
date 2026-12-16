@@ -1,0 +1,12 @@
+{
+  "name": "open-marketing-factory",
+  "description": "The Open Marketing Factory: an AI marketing team as skills.",
+  "owner": { "name": "Open Marketing Factory contributors" },
+  "plugins": [
+    {
+      "name": "open-marketing-factory",
+      "source": "./",
+      "description": "Marketing manager plus 14 specialist roles, with a work-tracker approval gate."
+    }
+  ]
+}

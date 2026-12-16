@@ -1,0 +1,8 @@
+# One term or phrase per line, case-insensitive. Lines starting with # are ignored.
+best-in-class
+world-class
+revolutionary
+game-changing
+guaranteed
+cutting-edge
+synergy

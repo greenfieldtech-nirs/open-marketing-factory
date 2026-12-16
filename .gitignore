@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+# a team's own workspace never belongs in this repo
+marketing/
